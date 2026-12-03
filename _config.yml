@@ -2,6 +2,7 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - dc2sql/
   - dc2php/
   - Dark-Com-2/
   - Dark-Com/
@@ -40,7 +41,6 @@ exclude:
   - Powershell/
   - Sentinel/
   - Robo-Knight-Demos/
-  - dc2sql/
   - Robo-Knight-Gallery/
   - JOE-TRON-LLMA/
   - JMC-ANDROID-APP-DEMO/

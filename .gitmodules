@@ -1,3 +1,9 @@
+[submodule "dc2sql"]
+	path = dc2sql
+	url = https://github.com/mercwar/dc2sql.git
+	branch = main
+	update = none
+
 [submodule "dc2php"]
 	path = dc2php
 	url = https://github.com/mercwar/dc2php.git
@@ -223,12 +229,6 @@
 [submodule "Robo-Knight-Demos"]
 	path = Robo-Knight-Demos
 	url = https://github.com/mercwar/Robo-Knight-Demos.git
-	branch = main
-	update = none
-
-[submodule "dc2sql"]
-	path = dc2sql
-	url = https://github.com/mercwar/dc2sql.git
 	branch = main
 	update = none
 
