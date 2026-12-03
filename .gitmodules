@@ -1,3 +1,27 @@
+[submodule "dc2php"]
+	path = dc2php
+	url = https://github.com/mercwar/dc2php.git
+	branch = main
+	update = none
+
+[submodule "Dark-Com-2"]
+	path = Dark-Com-2
+	url = https://github.com/mercwar/Dark-Com-2.git
+	branch = main
+	update = none
+
+[submodule "Dark-Com"]
+	path = Dark-Com
+	url = https://github.com/mercwar/Dark-Com.git
+	branch = main
+	update = none
+
+[submodule "CYHY-CMT"]
+	path = CYHY-CMT
+	url = https://github.com/mercwar/CYHY-CMT.git
+	branch = main
+	update = none
+
 [submodule "CYBORG-PROJECT-EXPLORER"]
 	path = CYBORG-PROJECT-EXPLORER
 	url = https://github.com/mercwar/CYBORG-PROJECT-EXPLORER.git
@@ -250,12 +274,6 @@
 	branch = main
 	update = none
 
-[submodule "Dark-Com"]
-	path = Dark-Com
-	url = https://github.com/mercwar/Dark-Com.git
-	branch = main
-	update = none
-
 [submodule "Stargate"]
 	path = Stargate
 	url = https://github.com/mercwar/Stargate.git
@@ -265,12 +283,6 @@
 [submodule "Navigator-AI-Academy"]
 	path = Navigator-AI-Academy
 	url = https://github.com/mercwar/Navigator-AI-Academy.git
-	branch = main
-	update = none
-
-[submodule "CYHY-CMT"]
-	path = CYHY-CMT
-	url = https://github.com/mercwar/CYHY-CMT.git
 	branch = main
 	update = none
 
@@ -316,12 +328,6 @@
 	branch = main
 	update = none
 
-[submodule "Dark-Com-2"]
-	path = Dark-Com-2
-	url = https://github.com/mercwar/Dark-Com-2.git
-	branch = main
-	update = none
-
 [submodule "Fire-Star-Alpha"]
 	path = Fire-Star-Alpha
 	url = https://github.com/mercwar/Fire-Star-Alpha.git
@@ -331,12 +337,6 @@
 [submodule "Navigator-MSVC-Academy"]
 	path = Navigator-MSVC-Academy
 	url = https://github.com/mercwar/Navigator-MSVC-Academy.git
-	branch = main
-	update = none
-
-[submodule "dc2php"]
-	path = dc2php
-	url = https://github.com/mercwar/dc2php.git
 	branch = main
 	update = none
 

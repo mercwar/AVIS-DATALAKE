@@ -2,6 +2,10 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - dc2php/
+  - Dark-Com-2/
+  - Dark-Com/
+  - CYHY-CMT/
   - CYBORG-PROJECT-EXPLORER/
   - CYBORG-LIVE-GIT-BROWSER/
   - Cyborg/
@@ -44,10 +48,8 @@ exclude:
   - Robo-Knight-Player/
   - GGML-LLAMA-MSVC-INSTALLER/
   - Navigator-GitHub-Academy/
-  - Dark-Com/
   - Stargate/
   - Navigator-AI-Academy/
-  - CYHY-CMT/
   - Quasar/
   - NAVIGATOR-LLM-ACADEMY/
   - Mercwar-AI/
@@ -55,9 +57,7 @@ exclude:
   - Navigator/
   - NEXUS/
   - Nebula/
-  - Dark-Com-2/
   - Fire-Star-Alpha/
   - Navigator-MSVC-Academy/
-  - dc2php/
   - robo-knight-inventory/
   - Genesis/
