@@ -2,6 +2,10 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - AVIS-TRAY-MENU/
+  - AVIS-LOGIC-CORE/
+  - AVIS-DROP/
+  - AVIS-DL/
   - AVIS-DATALAKE-ENGINE/
   - AVIS-ALERT-FVS/
   - AVIS-AI-INI-DIR-MK-SCAN/
@@ -53,11 +57,7 @@ exclude:
   - CBORG/
   - CBORD/
   - bin/
-  - AVIS-TRAY-MENU/
   - Avis-Station/
   - AVIS-SEARCH/
   - AVIS-NEWS/
-  - AVIS-LOGIC-CORE/
-  - AVIS-DROP/
-  - AVIS-DL/
   - AI/
