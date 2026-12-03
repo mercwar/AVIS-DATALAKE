@@ -1,3 +1,27 @@
+[submodule "AVIS-LOGIC-CORE"]
+	path = AVIS-LOGIC-CORE
+	url = https://github.com/mercwar/AVIS-LOGIC-CORE.git
+	branch = main
+	update = none
+
+[submodule "AVIS-DROP"]
+	path = AVIS-DROP
+	url = https://github.com/mercwar/AVIS-DROP.git
+	branch = main
+	update = none
+
+[submodule "AVIS-DL"]
+	path = AVIS-DL
+	url = https://github.com/mercwar/AVIS-DL.git
+	branch = main
+	update = none
+
+[submodule "AVIS-DATALAKE-ENGINE"]
+	path = AVIS-DATALAKE-ENGINE
+	url = https://github.com/mercwar/AVIS-DATALAKE-ENGINE.git
+	branch = main
+	update = none
+
 [submodule "AVIS-ALERT-FVS"]
 	path = AVIS-ALERT-FVS
 	url = https://github.com/mercwar/AVIS-ALERT-FVS.git
@@ -49,12 +73,6 @@
 [submodule "dc2url"]
 	path = dc2url
 	url = https://github.com/mercwar/dc2url.git
-	branch = main
-	update = none
-
-[submodule "AVIS-DL"]
-	path = AVIS-DL
-	url = https://github.com/mercwar/AVIS-DL.git
 	branch = main
 	update = none
 
@@ -190,18 +208,6 @@
 	branch = main
 	update = none
 
-[submodule "AVIS-DATALAKE-ENGINE"]
-	path = AVIS-DATALAKE-ENGINE
-	url = https://github.com/mercwar/AVIS-DATALAKE-ENGINE.git
-	branch = main
-	update = none
-
-[submodule "AVIS-DROP"]
-	path = AVIS-DROP
-	url = https://github.com/mercwar/AVIS-DROP.git
-	branch = main
-	update = none
-
 [submodule "AVIS-NEWS"]
 	path = AVIS-NEWS
 	url = https://github.com/mercwar/AVIS-NEWS.git
@@ -253,12 +259,6 @@
 [submodule "CL2"]
 	path = CL2
 	url = https://github.com/mercwar/CL2.git
-	branch = main
-	update = none
-
-[submodule "AVIS-LOGIC-CORE"]
-	path = AVIS-LOGIC-CORE
-	url = https://github.com/mercwar/AVIS-LOGIC-CORE.git
 	branch = main
 	update = none
 

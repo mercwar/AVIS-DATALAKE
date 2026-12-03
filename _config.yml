@@ -2,6 +2,10 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - AVIS-LOGIC-CORE/
+  - AVIS-DROP/
+  - AVIS-DL/
+  - AVIS-DATALAKE-ENGINE/
   - AVIS-ALERT-FVS/
   - AVIS-AI-INI-DIR-MK-SCAN/
   - AVIS/
@@ -11,7 +15,6 @@ exclude:
   - DHTML-STUDIO/
   - ECLIPSE/
   - dc2url/
-  - AVIS-DL/
   - LLM-Station/
   - Comics/
   - Avis-Station/
@@ -34,8 +37,6 @@ exclude:
   - Dark-Com/
   - Stargate/
   - Navigator-AI-Academy/
-  - AVIS-DATALAKE-ENGINE/
-  - AVIS-DROP/
   - AVIS-NEWS/
   - AVIS-SEARCH/
   - CVBGOD-EMOJI/
@@ -45,7 +46,6 @@ exclude:
   - Quasar/
   - AVIS-TRAY-MENU/
   - CL2/
-  - AVIS-LOGIC-CORE/
   - NAVIGATOR-LLM-ACADEMY/
   - Mercwar-AI/
   - Station/
