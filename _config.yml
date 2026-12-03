@@ -2,6 +2,11 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - CL2/
+  - CBORG/
+  - CBORD/
+  - bin/
+  - AVIS-TRAY-MENU/
   - Avis-Station/
   - AVIS-SEARCH/
   - AVIS-NEWS/
@@ -25,7 +30,6 @@ exclude:
   - Robo-Knight-Demos/
   - dc2sql/
   - CYBORD/
-  - CBORD/
   - Robo-Knight-Gallery/
   - JOE-TRON-LLMA/
   - JMC-ANDROID-APP-DEMO/
@@ -44,8 +48,6 @@ exclude:
   - CYBORG-LIVE-GIT-BROWSER/
   - CVBGODLY-CONSOLE/
   - Quasar/
-  - AVIS-TRAY-MENU/
-  - CL2/
   - NAVIGATOR-LLM-ACADEMY/
   - Mercwar-AI/
   - Station/
@@ -58,6 +60,4 @@ exclude:
   - Navigator-MSVC-Academy/
   - dc2php/
   - robo-knight-inventory/
-  - CBORG/
-  - bin/
   - Genesis/

@@ -1,3 +1,33 @@
+[submodule "CL2"]
+	path = CL2
+	url = https://github.com/mercwar/CL2.git
+	branch = main
+	update = none
+
+[submodule "CBORG"]
+	path = CBORG
+	url = https://github.com/mercwar/CBORG.git
+	branch = main
+	update = none
+
+[submodule "CBORD"]
+	path = CBORD
+	url = https://github.com/mercwar/CBORD.git
+	branch = main
+	update = none
+
+[submodule "bin"]
+	path = bin
+	url = https://github.com/mercwar/bin.git
+	branch = main
+	update = none
+
+[submodule "AVIS-TRAY-MENU"]
+	path = AVIS-TRAY-MENU
+	url = https://github.com/mercwar/AVIS-TRAY-MENU.git
+	branch = main
+	update = none
+
 [submodule "Avis-Station"]
 	path = Avis-Station
 	url = https://github.com/mercwar/Avis-Station.git
@@ -136,12 +166,6 @@
 	branch = main
 	update = none
 
-[submodule "CBORD"]
-	path = CBORD
-	url = https://github.com/mercwar/CBORD.git
-	branch = main
-	update = none
-
 [submodule "Robo-Knight-Gallery"]
 	path = Robo-Knight-Gallery
 	url = https://github.com/mercwar/Robo-Knight-Gallery.git
@@ -250,18 +274,6 @@
 	branch = main
 	update = none
 
-[submodule "AVIS-TRAY-MENU"]
-	path = AVIS-TRAY-MENU
-	url = https://github.com/mercwar/AVIS-TRAY-MENU.git
-	branch = main
-	update = none
-
-[submodule "CL2"]
-	path = CL2
-	url = https://github.com/mercwar/CL2.git
-	branch = main
-	update = none
-
 [submodule "NAVIGATOR-LLM-ACADEMY"]
 	path = NAVIGATOR-LLM-ACADEMY
 	url = https://github.com/mercwar/NAVIGATOR-LLM-ACADEMY.git
@@ -331,18 +343,6 @@
 [submodule "robo-knight-inventory"]
 	path = robo-knight-inventory
 	url = https://github.com/mercwar/robo-knight-inventory.git
-	branch = main
-	update = none
-
-[submodule "CBORG"]
-	path = CBORG
-	url = https://github.com/mercwar/CBORG.git
-	branch = main
-	update = none
-
-[submodule "bin"]
-	path = bin
-	url = https://github.com/mercwar/bin.git
 	branch = main
 	update = none
 
