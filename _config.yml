@@ -2,6 +2,10 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - CYBORG-PROJECT-EXPLORER/
+  - CYBORG-LIVE-GIT-BROWSER/
+  - Cyborg/
+  - CYBORD/
   - CVBGODLY-CONSOLE/
   - CVBGOD-EMOJI/
   - CRON/
@@ -33,13 +37,10 @@ exclude:
   - Sentinel/
   - Robo-Knight-Demos/
   - dc2sql/
-  - CYBORD/
   - Robo-Knight-Gallery/
   - JOE-TRON-LLMA/
   - JMC-ANDROID-APP-DEMO/
-  - Cyborg/
   - Fire-Gem/
-  - CYBORG-PROJECT-EXPLORER/
   - Robo-Knight-Player/
   - GGML-LLAMA-MSVC-INSTALLER/
   - Navigator-GitHub-Academy/
@@ -47,7 +48,6 @@ exclude:
   - Stargate/
   - Navigator-AI-Academy/
   - CYHY-CMT/
-  - CYBORG-LIVE-GIT-BROWSER/
   - Quasar/
   - NAVIGATOR-LLM-ACADEMY/
   - Mercwar-AI/
