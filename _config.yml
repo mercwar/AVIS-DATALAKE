@@ -2,6 +2,10 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - Robo-Knight-Demos/
+  - Quasar/
+  - Powershell/
+  - NEXUS/
   - Nebula/
   - Navigator-MSVC-Academy/
   - NAVIGATOR-LLM-ACADEMY/
@@ -51,13 +55,9 @@ exclude:
   - AVIS/
   - AI/
   - AI-DL/
-  - Powershell/
   - Sentinel/
-  - Robo-Knight-Demos/
   - Robo-Knight-Gallery/
   - Robo-Knight-Player/
   - Stargate/
-  - Quasar/
   - Station/
-  - NEXUS/
   - robo-knight-inventory/

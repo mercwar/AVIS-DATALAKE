@@ -1,3 +1,27 @@
+[submodule "Robo-Knight-Demos"]
+	path = Robo-Knight-Demos
+	url = https://github.com/mercwar/Robo-Knight-Demos.git
+	branch = main
+	update = none
+
+[submodule "Quasar"]
+	path = Quasar
+	url = https://github.com/mercwar/Quasar.git
+	branch = main
+	update = none
+
+[submodule "Powershell"]
+	path = Powershell
+	url = https://github.com/mercwar/Powershell.git
+	branch = main
+	update = none
+
+[submodule "NEXUS"]
+	path = NEXUS
+	url = https://github.com/mercwar/NEXUS.git
+	branch = main
+	update = none
+
 [submodule "Nebula"]
 	path = Nebula
 	url = https://github.com/mercwar/Nebula.git
@@ -292,21 +316,9 @@
 	branch = main
 	update = none
 
-[submodule "Powershell"]
-	path = Powershell
-	url = https://github.com/mercwar/Powershell.git
-	branch = main
-	update = none
-
 [submodule "Sentinel"]
 	path = Sentinel
 	url = https://github.com/mercwar/Sentinel.git
-	branch = main
-	update = none
-
-[submodule "Robo-Knight-Demos"]
-	path = Robo-Knight-Demos
-	url = https://github.com/mercwar/Robo-Knight-Demos.git
 	branch = main
 	update = none
 
@@ -328,21 +340,9 @@
 	branch = main
 	update = none
 
-[submodule "Quasar"]
-	path = Quasar
-	url = https://github.com/mercwar/Quasar.git
-	branch = main
-	update = none
-
 [submodule "Station"]
 	path = Station
 	url = https://github.com/mercwar/Station.git
-	branch = main
-	update = none
-
-[submodule "NEXUS"]
-	path = NEXUS
-	url = https://github.com/mercwar/NEXUS.git
 	branch = main
 	update = none
 
