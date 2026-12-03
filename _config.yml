@@ -2,6 +2,11 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - CVBGODLY-CONSOLE/
+  - CVBGOD-EMOJI/
+  - CRON/
+  - Constellation/
+  - Comics/
   - CL2/
   - CBORG/
   - CBORD/
@@ -24,7 +29,6 @@ exclude:
   - ECLIPSE/
   - dc2url/
   - LLM-Station/
-  - Comics/
   - Powershell/
   - Sentinel/
   - Robo-Knight-Demos/
@@ -35,7 +39,6 @@ exclude:
   - JMC-ANDROID-APP-DEMO/
   - Cyborg/
   - Fire-Gem/
-  - CRON/
   - CYBORG-PROJECT-EXPLORER/
   - Robo-Knight-Player/
   - GGML-LLAMA-MSVC-INSTALLER/
@@ -43,10 +46,8 @@ exclude:
   - Dark-Com/
   - Stargate/
   - Navigator-AI-Academy/
-  - CVBGOD-EMOJI/
   - CYHY-CMT/
   - CYBORG-LIVE-GIT-BROWSER/
-  - CVBGODLY-CONSOLE/
   - Quasar/
   - NAVIGATOR-LLM-ACADEMY/
   - Mercwar-AI/
@@ -54,7 +55,6 @@ exclude:
   - Navigator/
   - NEXUS/
   - Nebula/
-  - Constellation/
   - Dark-Com-2/
   - Fire-Star-Alpha/
   - Navigator-MSVC-Academy/

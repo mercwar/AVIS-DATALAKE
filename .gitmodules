@@ -1,3 +1,33 @@
+[submodule "CVBGODLY-CONSOLE"]
+	path = CVBGODLY-CONSOLE
+	url = https://github.com/mercwar/CVBGODLY-CONSOLE.git
+	branch = main
+	update = none
+
+[submodule "CVBGOD-EMOJI"]
+	path = CVBGOD-EMOJI
+	url = https://github.com/mercwar/CVBGOD-EMOJI.git
+	branch = main
+	update = none
+
+[submodule "CRON"]
+	path = CRON
+	url = https://github.com/mercwar/CRON.git
+	branch = main
+	update = none
+
+[submodule "Constellation"]
+	path = Constellation
+	url = https://github.com/mercwar/Constellation.git
+	branch = main
+	update = none
+
+[submodule "Comics"]
+	path = Comics
+	url = https://github.com/mercwar/Comics.git
+	branch = main
+	update = none
+
 [submodule "CL2"]
 	path = CL2
 	url = https://github.com/mercwar/CL2.git
@@ -130,12 +160,6 @@
 	branch = main
 	update = none
 
-[submodule "Comics"]
-	path = Comics
-	url = https://github.com/mercwar/Comics.git
-	branch = main
-	update = none
-
 [submodule "Powershell"]
 	path = Powershell
 	url = https://github.com/mercwar/Powershell.git
@@ -196,12 +220,6 @@
 	branch = main
 	update = none
 
-[submodule "CRON"]
-	path = CRON
-	url = https://github.com/mercwar/CRON.git
-	branch = main
-	update = none
-
 [submodule "CYBORG-PROJECT-EXPLORER"]
 	path = CYBORG-PROJECT-EXPLORER
 	url = https://github.com/mercwar/CYBORG-PROJECT-EXPLORER.git
@@ -244,12 +262,6 @@
 	branch = main
 	update = none
 
-[submodule "CVBGOD-EMOJI"]
-	path = CVBGOD-EMOJI
-	url = https://github.com/mercwar/CVBGOD-EMOJI.git
-	branch = main
-	update = none
-
 [submodule "CYHY-CMT"]
 	path = CYHY-CMT
 	url = https://github.com/mercwar/CYHY-CMT.git
@@ -259,12 +271,6 @@
 [submodule "CYBORG-LIVE-GIT-BROWSER"]
 	path = CYBORG-LIVE-GIT-BROWSER
 	url = https://github.com/mercwar/CYBORG-LIVE-GIT-BROWSER.git
-	branch = main
-	update = none
-
-[submodule "CVBGODLY-CONSOLE"]
-	path = CVBGODLY-CONSOLE
-	url = https://github.com/mercwar/CVBGODLY-CONSOLE.git
 	branch = main
 	update = none
 
@@ -307,12 +313,6 @@
 [submodule "Nebula"]
 	path = Nebula
 	url = https://github.com/mercwar/Nebula.git
-	branch = main
-	update = none
-
-[submodule "Constellation"]
-	path = Constellation
-	url = https://github.com/mercwar/Constellation.git
 	branch = main
 	update = none
 
