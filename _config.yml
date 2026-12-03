@@ -2,6 +2,12 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - Station/
+  - Stargate/
+  - Sentinel/
+  - Robo-Knight-Player/
+  - robo-knight-inventory/
+  - Robo-Knight-Gallery/
   - Robo-Knight-Demos/
   - Quasar/
   - Powershell/
@@ -55,9 +61,3 @@ exclude:
   - AVIS/
   - AI/
   - AI-DL/
-  - Sentinel/
-  - Robo-Knight-Gallery/
-  - Robo-Knight-Player/
-  - Stargate/
-  - Station/
-  - robo-knight-inventory/

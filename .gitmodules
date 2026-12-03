@@ -1,3 +1,39 @@
+[submodule "Station"]
+	path = Station
+	url = https://github.com/mercwar/Station.git
+	branch = main
+	update = none
+
+[submodule "Stargate"]
+	path = Stargate
+	url = https://github.com/mercwar/Stargate.git
+	branch = main
+	update = none
+
+[submodule "Sentinel"]
+	path = Sentinel
+	url = https://github.com/mercwar/Sentinel.git
+	branch = main
+	update = none
+
+[submodule "Robo-Knight-Player"]
+	path = Robo-Knight-Player
+	url = https://github.com/mercwar/Robo-Knight-Player.git
+	branch = main
+	update = none
+
+[submodule "robo-knight-inventory"]
+	path = robo-knight-inventory
+	url = https://github.com/mercwar/robo-knight-inventory.git
+	branch = main
+	update = none
+
+[submodule "Robo-Knight-Gallery"]
+	path = Robo-Knight-Gallery
+	url = https://github.com/mercwar/Robo-Knight-Gallery.git
+	branch = main
+	update = none
+
 [submodule "Robo-Knight-Demos"]
 	path = Robo-Knight-Demos
 	url = https://github.com/mercwar/Robo-Knight-Demos.git
@@ -313,41 +349,5 @@
 [submodule "AI-DL"]
 	path = AI-DL
 	url = https://github.com/mercwar/AI-DL.git
-	branch = main
-	update = none
-
-[submodule "Sentinel"]
-	path = Sentinel
-	url = https://github.com/mercwar/Sentinel.git
-	branch = main
-	update = none
-
-[submodule "Robo-Knight-Gallery"]
-	path = Robo-Knight-Gallery
-	url = https://github.com/mercwar/Robo-Knight-Gallery.git
-	branch = main
-	update = none
-
-[submodule "Robo-Knight-Player"]
-	path = Robo-Knight-Player
-	url = https://github.com/mercwar/Robo-Knight-Player.git
-	branch = main
-	update = none
-
-[submodule "Stargate"]
-	path = Stargate
-	url = https://github.com/mercwar/Stargate.git
-	branch = main
-	update = none
-
-[submodule "Station"]
-	path = Station
-	url = https://github.com/mercwar/Station.git
-	branch = main
-	update = none
-
-[submodule "robo-knight-inventory"]
-	path = robo-knight-inventory
-	url = https://github.com/mercwar/robo-knight-inventory.git
 	branch = main
 	update = none
