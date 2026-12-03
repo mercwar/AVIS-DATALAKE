@@ -1,3 +1,21 @@
+[submodule "AVIS-AI-INI-DIR-MK-SCAN"]
+	path = AVIS-AI-INI-DIR-MK-SCAN
+	url = https://github.com/mercwar/AVIS-AI-INI-DIR-MK-SCAN.git
+	branch = main
+	update = none
+
+[submodule "AVIS"]
+	path = AVIS
+	url = https://github.com/mercwar/AVIS.git
+	branch = main
+	update = none
+
+[submodule "AI-DL"]
+	path = AI-DL
+	url = https://github.com/mercwar/AI-DL.git
+	branch = main
+	update = none
+
 [submodule "Station"]
 	path = Station
 	url = https://github.com/mercwar/Station.git
@@ -328,26 +346,8 @@
 	branch = main
 	update = none
 
-[submodule "AVIS-AI-INI-DIR-MK-SCAN"]
-	path = AVIS-AI-INI-DIR-MK-SCAN
-	url = https://github.com/mercwar/AVIS-AI-INI-DIR-MK-SCAN.git
-	branch = main
-	update = none
-
-[submodule "AVIS"]
-	path = AVIS
-	url = https://github.com/mercwar/AVIS.git
-	branch = main
-	update = none
-
 [submodule "AI"]
 	path = AI
 	url = https://github.com/mercwar/AI.git
-	branch = main
-	update = none
-
-[submodule "AI-DL"]
-	path = AI-DL
-	url = https://github.com/mercwar/AI-DL.git
 	branch = main
 	update = none

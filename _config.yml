@@ -2,6 +2,9 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - AVIS-AI-INI-DIR-MK-SCAN/
+  - AVIS/
+  - AI-DL/
   - Station/
   - Stargate/
   - Sentinel/
@@ -57,7 +60,4 @@ exclude:
   - AVIS-DL/
   - AVIS-DATALAKE-ENGINE/
   - AVIS-ALERT-FVS/
-  - AVIS-AI-INI-DIR-MK-SCAN/
-  - AVIS/
   - AI/
-  - AI-DL/
