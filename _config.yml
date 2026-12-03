@@ -2,6 +2,11 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - Navigator/
+  - Mercwar-AI/
+  - mercwar/
+  - LLM-Station/
+  - JOE-TRON-LLMA/
   - JMC-ANDROID-APP-DEMO/
   - GGML-LLAMA-MSVC-INSTALLER/
   - Genesis/
@@ -40,23 +45,18 @@ exclude:
   - AVIS-AI-INI-DIR-MK-SCAN/
   - AVIS/
   - AI/
-  - mercwar/
   - AI-DL/
-  - LLM-Station/
   - Powershell/
   - Sentinel/
   - Robo-Knight-Demos/
   - Robo-Knight-Gallery/
-  - JOE-TRON-LLMA/
   - Robo-Knight-Player/
   - Navigator-GitHub-Academy/
   - Stargate/
   - Navigator-AI-Academy/
   - Quasar/
   - NAVIGATOR-LLM-ACADEMY/
-  - Mercwar-AI/
   - Station/
-  - Navigator/
   - NEXUS/
   - Nebula/
   - Navigator-MSVC-Academy/

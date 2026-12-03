@@ -1,3 +1,33 @@
+[submodule "Navigator"]
+	path = Navigator
+	url = https://github.com/mercwar/Navigator.git
+	branch = main
+	update = none
+
+[submodule "Mercwar-AI"]
+	path = Mercwar-AI
+	url = https://github.com/mercwar/Mercwar-AI.git
+	branch = main
+	update = none
+
+[submodule "mercwar"]
+	path = mercwar
+	url = https://github.com/mercwar/mercwar.git
+	branch = main
+	update = none
+
+[submodule "LLM-Station"]
+	path = LLM-Station
+	url = https://github.com/mercwar/LLM-Station.git
+	branch = main
+	update = none
+
+[submodule "JOE-TRON-LLMA"]
+	path = JOE-TRON-LLMA
+	url = https://github.com/mercwar/JOE-TRON-LLMA.git
+	branch = main
+	update = none
+
 [submodule "JMC-ANDROID-APP-DEMO"]
 	path = JMC-ANDROID-APP-DEMO
 	url = https://github.com/mercwar/JMC-ANDROID-APP-DEMO.git
@@ -226,21 +256,9 @@
 	branch = main
 	update = none
 
-[submodule "mercwar"]
-	path = mercwar
-	url = https://github.com/mercwar/mercwar.git
-	branch = main
-	update = none
-
 [submodule "AI-DL"]
 	path = AI-DL
 	url = https://github.com/mercwar/AI-DL.git
-	branch = main
-	update = none
-
-[submodule "LLM-Station"]
-	path = LLM-Station
-	url = https://github.com/mercwar/LLM-Station.git
 	branch = main
 	update = none
 
@@ -265,12 +283,6 @@
 [submodule "Robo-Knight-Gallery"]
 	path = Robo-Knight-Gallery
 	url = https://github.com/mercwar/Robo-Knight-Gallery.git
-	branch = main
-	update = none
-
-[submodule "JOE-TRON-LLMA"]
-	path = JOE-TRON-LLMA
-	url = https://github.com/mercwar/JOE-TRON-LLMA.git
 	branch = main
 	update = none
 
@@ -310,21 +322,9 @@
 	branch = main
 	update = none
 
-[submodule "Mercwar-AI"]
-	path = Mercwar-AI
-	url = https://github.com/mercwar/Mercwar-AI.git
-	branch = main
-	update = none
-
 [submodule "Station"]
 	path = Station
 	url = https://github.com/mercwar/Station.git
-	branch = main
-	update = none
-
-[submodule "Navigator"]
-	path = Navigator
-	url = https://github.com/mercwar/Navigator.git
 	branch = main
 	update = none
 
