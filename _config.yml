@@ -2,6 +2,10 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - Fire-Gem/
+  - ECLIPSE/
+  - DHTML-STUDIO/
+  - dc2url/
   - dc2sql/
   - dc2php/
   - Dark-Com-2/
@@ -34,9 +38,6 @@ exclude:
   - AI/
   - mercwar/
   - AI-DL/
-  - DHTML-STUDIO/
-  - ECLIPSE/
-  - dc2url/
   - LLM-Station/
   - Powershell/
   - Sentinel/
@@ -44,7 +45,6 @@ exclude:
   - Robo-Knight-Gallery/
   - JOE-TRON-LLMA/
   - JMC-ANDROID-APP-DEMO/
-  - Fire-Gem/
   - Robo-Knight-Player/
   - GGML-LLAMA-MSVC-INSTALLER/
   - Navigator-GitHub-Academy/

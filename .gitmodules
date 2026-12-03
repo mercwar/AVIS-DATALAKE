@@ -1,3 +1,27 @@
+[submodule "Fire-Gem"]
+	path = Fire-Gem
+	url = https://github.com/mercwar/Fire-Gem.git
+	branch = main
+	update = none
+
+[submodule "ECLIPSE"]
+	path = ECLIPSE
+	url = https://github.com/mercwar/ECLIPSE.git
+	branch = main
+	update = none
+
+[submodule "DHTML-STUDIO"]
+	path = DHTML-STUDIO
+	url = https://github.com/mercwar/DHTML-STUDIO.git
+	branch = main
+	update = none
+
+[submodule "dc2url"]
+	path = dc2url
+	url = https://github.com/mercwar/dc2url.git
+	branch = main
+	update = none
+
 [submodule "dc2sql"]
 	path = dc2sql
 	url = https://github.com/mercwar/dc2sql.git
@@ -190,24 +214,6 @@
 	branch = main
 	update = none
 
-[submodule "DHTML-STUDIO"]
-	path = DHTML-STUDIO
-	url = https://github.com/mercwar/DHTML-STUDIO.git
-	branch = main
-	update = none
-
-[submodule "ECLIPSE"]
-	path = ECLIPSE
-	url = https://github.com/mercwar/ECLIPSE.git
-	branch = main
-	update = none
-
-[submodule "dc2url"]
-	path = dc2url
-	url = https://github.com/mercwar/dc2url.git
-	branch = main
-	update = none
-
 [submodule "LLM-Station"]
 	path = LLM-Station
 	url = https://github.com/mercwar/LLM-Station.git
@@ -247,12 +253,6 @@
 [submodule "JMC-ANDROID-APP-DEMO"]
 	path = JMC-ANDROID-APP-DEMO
 	url = https://github.com/mercwar/JMC-ANDROID-APP-DEMO.git
-	branch = main
-	update = none
-
-[submodule "Fire-Gem"]
-	path = Fire-Gem
-	url = https://github.com/mercwar/Fire-Gem.git
 	branch = main
 	update = none
 
