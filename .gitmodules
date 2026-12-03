@@ -1,3 +1,27 @@
+[submodule "JMC-ANDROID-APP-DEMO"]
+	path = JMC-ANDROID-APP-DEMO
+	url = https://github.com/mercwar/JMC-ANDROID-APP-DEMO.git
+	branch = main
+	update = none
+
+[submodule "GGML-LLAMA-MSVC-INSTALLER"]
+	path = GGML-LLAMA-MSVC-INSTALLER
+	url = https://github.com/mercwar/GGML-LLAMA-MSVC-INSTALLER.git
+	branch = main
+	update = none
+
+[submodule "Genesis"]
+	path = Genesis
+	url = https://github.com/mercwar/Genesis.git
+	branch = main
+	update = none
+
+[submodule "Fire-Star-Alpha"]
+	path = Fire-Star-Alpha
+	url = https://github.com/mercwar/Fire-Star-Alpha.git
+	branch = main
+	update = none
+
 [submodule "Fire-Gem"]
 	path = Fire-Gem
 	url = https://github.com/mercwar/Fire-Gem.git
@@ -250,21 +274,9 @@
 	branch = main
 	update = none
 
-[submodule "JMC-ANDROID-APP-DEMO"]
-	path = JMC-ANDROID-APP-DEMO
-	url = https://github.com/mercwar/JMC-ANDROID-APP-DEMO.git
-	branch = main
-	update = none
-
 [submodule "Robo-Knight-Player"]
 	path = Robo-Knight-Player
 	url = https://github.com/mercwar/Robo-Knight-Player.git
-	branch = main
-	update = none
-
-[submodule "GGML-LLAMA-MSVC-INSTALLER"]
-	path = GGML-LLAMA-MSVC-INSTALLER
-	url = https://github.com/mercwar/GGML-LLAMA-MSVC-INSTALLER.git
 	branch = main
 	update = none
 
@@ -328,12 +340,6 @@
 	branch = main
 	update = none
 
-[submodule "Fire-Star-Alpha"]
-	path = Fire-Star-Alpha
-	url = https://github.com/mercwar/Fire-Star-Alpha.git
-	branch = main
-	update = none
-
 [submodule "Navigator-MSVC-Academy"]
 	path = Navigator-MSVC-Academy
 	url = https://github.com/mercwar/Navigator-MSVC-Academy.git
@@ -343,11 +349,5 @@
 [submodule "robo-knight-inventory"]
 	path = robo-knight-inventory
 	url = https://github.com/mercwar/robo-knight-inventory.git
-	branch = main
-	update = none
-
-[submodule "Genesis"]
-	path = Genesis
-	url = https://github.com/mercwar/Genesis.git
 	branch = main
 	update = none

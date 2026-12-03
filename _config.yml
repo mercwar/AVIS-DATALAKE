@@ -2,6 +2,10 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - JMC-ANDROID-APP-DEMO/
+  - GGML-LLAMA-MSVC-INSTALLER/
+  - Genesis/
+  - Fire-Star-Alpha/
   - Fire-Gem/
   - ECLIPSE/
   - DHTML-STUDIO/
@@ -44,9 +48,7 @@ exclude:
   - Robo-Knight-Demos/
   - Robo-Knight-Gallery/
   - JOE-TRON-LLMA/
-  - JMC-ANDROID-APP-DEMO/
   - Robo-Knight-Player/
-  - GGML-LLAMA-MSVC-INSTALLER/
   - Navigator-GitHub-Academy/
   - Stargate/
   - Navigator-AI-Academy/
@@ -57,7 +59,5 @@ exclude:
   - Navigator/
   - NEXUS/
   - Nebula/
-  - Fire-Star-Alpha/
   - Navigator-MSVC-Academy/
   - robo-knight-inventory/
-  - Genesis/
