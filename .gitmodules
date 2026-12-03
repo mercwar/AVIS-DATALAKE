@@ -1,3 +1,21 @@
+[submodule "DHTML-STUDIO"]
+	path = DHTML-STUDIO
+	url = https://github.com/mercwar/DHTML-STUDIO.git
+	branch = main
+	update = none
+
+[submodule "LLM-Station"]
+	path = LLM-Station
+	url = https://github.com/mercwar/LLM-Station.git
+	branch = main
+	update = none
+
+[submodule "mercwar"]
+	path = mercwar
+	url = https://github.com/mercwar/mercwar.git
+	branch = main
+	update = none
+
 [submodule "AVIS-TRAY-MENU"]
 	path = AVIS-TRAY-MENU
 	url = https://github.com/mercwar/AVIS-TRAY-MENU.git
@@ -154,18 +172,6 @@
 	branch = main
 	update = none
 
-[submodule "mercwar"]
-	path = mercwar
-	url = https://github.com/mercwar/mercwar.git
-	branch = main
-	update = none
-
-[submodule "LLM-Station"]
-	path = LLM-Station
-	url = https://github.com/mercwar/LLM-Station.git
-	branch = main
-	update = none
-
 [submodule "JOE-TRON-LLMA"]
 	path = JOE-TRON-LLMA
 	url = https://github.com/mercwar/JOE-TRON-LLMA.git
@@ -205,12 +211,6 @@
 [submodule "ECLIPSE"]
 	path = ECLIPSE
 	url = https://github.com/mercwar/ECLIPSE.git
-	branch = main
-	update = none
-
-[submodule "DHTML-STUDIO"]
-	path = DHTML-STUDIO
-	url = https://github.com/mercwar/DHTML-STUDIO.git
 	branch = main
 	update = none
 

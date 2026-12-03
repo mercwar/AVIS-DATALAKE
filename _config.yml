@@ -2,6 +2,9 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - DHTML-STUDIO/
+  - LLM-Station/
+  - mercwar/
   - AVIS-TRAY-MENU/
   - AVIS-LOGIC-CORE/
   - AVIS-DROP/
@@ -28,8 +31,6 @@ exclude:
   - Navigator-AI-Academy/
   - Navigator/
   - Mercwar-AI/
-  - mercwar/
-  - LLM-Station/
   - JOE-TRON-LLMA/
   - JMC-ANDROID-APP-DEMO/
   - GGML-LLAMA-MSVC-INSTALLER/
@@ -37,7 +38,6 @@ exclude:
   - Fire-Star-Alpha/
   - Fire-Gem/
   - ECLIPSE/
-  - DHTML-STUDIO/
   - dc2url/
   - dc2sql/
   - dc2php/
