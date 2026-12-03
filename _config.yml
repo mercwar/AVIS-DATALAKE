@@ -2,6 +2,9 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - Avis-Station/
+  - AVIS-SEARCH/
+  - AVIS-NEWS/
   - AVIS-LOGIC-CORE/
   - AVIS-DROP/
   - AVIS-DL/
@@ -17,7 +20,6 @@ exclude:
   - dc2url/
   - LLM-Station/
   - Comics/
-  - Avis-Station/
   - Powershell/
   - Sentinel/
   - Robo-Knight-Demos/
@@ -37,8 +39,6 @@ exclude:
   - Dark-Com/
   - Stargate/
   - Navigator-AI-Academy/
-  - AVIS-NEWS/
-  - AVIS-SEARCH/
   - CVBGOD-EMOJI/
   - CYHY-CMT/
   - CYBORG-LIVE-GIT-BROWSER/

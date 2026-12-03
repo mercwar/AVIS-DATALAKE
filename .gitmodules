@@ -1,3 +1,21 @@
+[submodule "Avis-Station"]
+	path = Avis-Station
+	url = https://github.com/mercwar/Avis-Station.git
+	branch = main
+	update = none
+
+[submodule "AVIS-SEARCH"]
+	path = AVIS-SEARCH
+	url = https://github.com/mercwar/AVIS-SEARCH.git
+	branch = main
+	update = none
+
+[submodule "AVIS-NEWS"]
+	path = AVIS-NEWS
+	url = https://github.com/mercwar/AVIS-NEWS.git
+	branch = main
+	update = none
+
 [submodule "AVIS-LOGIC-CORE"]
 	path = AVIS-LOGIC-CORE
 	url = https://github.com/mercwar/AVIS-LOGIC-CORE.git
@@ -85,12 +103,6 @@
 [submodule "Comics"]
 	path = Comics
 	url = https://github.com/mercwar/Comics.git
-	branch = main
-	update = none
-
-[submodule "Avis-Station"]
-	path = Avis-Station
-	url = https://github.com/mercwar/Avis-Station.git
 	branch = main
 	update = none
 
@@ -205,18 +217,6 @@
 [submodule "Navigator-AI-Academy"]
 	path = Navigator-AI-Academy
 	url = https://github.com/mercwar/Navigator-AI-Academy.git
-	branch = main
-	update = none
-
-[submodule "AVIS-NEWS"]
-	path = AVIS-NEWS
-	url = https://github.com/mercwar/AVIS-NEWS.git
-	branch = main
-	update = none
-
-[submodule "AVIS-SEARCH"]
-	path = AVIS-SEARCH
-	url = https://github.com/mercwar/AVIS-SEARCH.git
 	branch = main
 	update = none
 
