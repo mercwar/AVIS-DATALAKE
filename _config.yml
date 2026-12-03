@@ -2,6 +2,11 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
+  - Nebula/
+  - Navigator-MSVC-Academy/
+  - NAVIGATOR-LLM-ACADEMY/
+  - Navigator-GitHub-Academy/
+  - Navigator-AI-Academy/
   - Navigator/
   - Mercwar-AI/
   - mercwar/
@@ -51,13 +56,8 @@ exclude:
   - Robo-Knight-Demos/
   - Robo-Knight-Gallery/
   - Robo-Knight-Player/
-  - Navigator-GitHub-Academy/
   - Stargate/
-  - Navigator-AI-Academy/
   - Quasar/
-  - NAVIGATOR-LLM-ACADEMY/
   - Station/
   - NEXUS/
-  - Nebula/
-  - Navigator-MSVC-Academy/
   - robo-knight-inventory/

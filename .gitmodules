@@ -1,3 +1,33 @@
+[submodule "Nebula"]
+	path = Nebula
+	url = https://github.com/mercwar/Nebula.git
+	branch = main
+	update = none
+
+[submodule "Navigator-MSVC-Academy"]
+	path = Navigator-MSVC-Academy
+	url = https://github.com/mercwar/Navigator-MSVC-Academy.git
+	branch = main
+	update = none
+
+[submodule "NAVIGATOR-LLM-ACADEMY"]
+	path = NAVIGATOR-LLM-ACADEMY
+	url = https://github.com/mercwar/NAVIGATOR-LLM-ACADEMY.git
+	branch = main
+	update = none
+
+[submodule "Navigator-GitHub-Academy"]
+	path = Navigator-GitHub-Academy
+	url = https://github.com/mercwar/Navigator-GitHub-Academy.git
+	branch = main
+	update = none
+
+[submodule "Navigator-AI-Academy"]
+	path = Navigator-AI-Academy
+	url = https://github.com/mercwar/Navigator-AI-Academy.git
+	branch = main
+	update = none
+
 [submodule "Navigator"]
 	path = Navigator
 	url = https://github.com/mercwar/Navigator.git
@@ -292,33 +322,15 @@
 	branch = main
 	update = none
 
-[submodule "Navigator-GitHub-Academy"]
-	path = Navigator-GitHub-Academy
-	url = https://github.com/mercwar/Navigator-GitHub-Academy.git
-	branch = main
-	update = none
-
 [submodule "Stargate"]
 	path = Stargate
 	url = https://github.com/mercwar/Stargate.git
 	branch = main
 	update = none
 
-[submodule "Navigator-AI-Academy"]
-	path = Navigator-AI-Academy
-	url = https://github.com/mercwar/Navigator-AI-Academy.git
-	branch = main
-	update = none
-
 [submodule "Quasar"]
 	path = Quasar
 	url = https://github.com/mercwar/Quasar.git
-	branch = main
-	update = none
-
-[submodule "NAVIGATOR-LLM-ACADEMY"]
-	path = NAVIGATOR-LLM-ACADEMY
-	url = https://github.com/mercwar/NAVIGATOR-LLM-ACADEMY.git
 	branch = main
 	update = none
 
@@ -331,18 +343,6 @@
 [submodule "NEXUS"]
 	path = NEXUS
 	url = https://github.com/mercwar/NEXUS.git
-	branch = main
-	update = none
-
-[submodule "Nebula"]
-	path = Nebula
-	url = https://github.com/mercwar/Nebula.git
-	branch = main
-	update = none
-
-[submodule "Navigator-MSVC-Academy"]
-	path = Navigator-MSVC-Academy
-	url = https://github.com/mercwar/Navigator-MSVC-Academy.git
 	branch = main
 	update = none
 
