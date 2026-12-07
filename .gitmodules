@@ -1,99 +1,3 @@
-[submodule "bin"]
-	path = bin
-	url = https://github.com/mercwar/bin.git
-	branch = main
-	update = none
-
-[submodule "LLM-Station"]
-	path = LLM-Station
-	url = https://github.com/mercwar/LLM-Station.git
-	branch = main
-	update = none
-
-[submodule "mercwar"]
-	path = mercwar
-	url = https://github.com/mercwar/mercwar.git
-	branch = main
-	update = none
-
-[submodule "AVIS-LOGIC-CORE"]
-	path = AVIS-LOGIC-CORE
-	url = https://github.com/mercwar/AVIS-LOGIC-CORE.git
-	branch = main
-	update = none
-
-[submodule "AVIS-DROP"]
-	path = AVIS-DROP
-	url = https://github.com/mercwar/AVIS-DROP.git
-	branch = main
-	update = none
-
-[submodule "AVIS-DL"]
-	path = AVIS-DL
-	url = https://github.com/mercwar/AVIS-DL.git
-	branch = main
-	update = none
-
-[submodule "AVIS"]
-	path = AVIS
-	url = https://github.com/mercwar/AVIS.git
-	branch = main
-	update = none
-
-[submodule "AVIS-DATALAKE-ENGINE"]
-	path = AVIS-DATALAKE-ENGINE
-	url = https://github.com/mercwar/AVIS-DATALAKE-ENGINE.git
-	branch = main
-	update = none
-
-[submodule "AVIS-ALERT-FVS"]
-	path = AVIS-ALERT-FVS
-	url = https://github.com/mercwar/AVIS-ALERT-FVS.git
-	branch = main
-	update = none
-
-[submodule "AVIS-AI-INI-DIR-MK-SCAN"]
-	path = AVIS-AI-INI-DIR-MK-SCAN
-	url = https://github.com/mercwar/AVIS-AI-INI-DIR-MK-SCAN.git
-	branch = main
-	update = none
-
-[submodule "AI-DL"]
-	path = AI-DL
-	url = https://github.com/mercwar/AI-DL.git
-	branch = main
-	update = none
-
-[submodule "Station"]
-	path = Station
-	url = https://github.com/mercwar/Station.git
-	branch = main
-	update = none
-
-[submodule "Robo-Knight-Player"]
-	path = Robo-Knight-Player
-	url = https://github.com/mercwar/Robo-Knight-Player.git
-	branch = main
-	update = none
-
-[submodule "Robo-Knight-Demos"]
-	path = Robo-Knight-Demos
-	url = https://github.com/mercwar/Robo-Knight-Demos.git
-	branch = main
-	update = none
-
-[submodule "Quasar"]
-	path = Quasar
-	url = https://github.com/mercwar/Quasar.git
-	branch = main
-	update = none
-
-[submodule "Powershell"]
-	path = Powershell
-	url = https://github.com/mercwar/Powershell.git
-	branch = main
-	update = none
-
 [submodule "Nebula"]
 	path = Nebula
 	url = https://github.com/mercwar/Nebula.git
@@ -103,6 +7,102 @@
 [submodule "Navigator-MSVC-Academy"]
 	path = Navigator-MSVC-Academy
 	url = https://github.com/mercwar/Navigator-MSVC-Academy.git
+	branch = main
+	update = none
+
+[submodule "Powershell"]
+	path = Powershell
+	url = https://github.com/mercwar/Powershell.git
+	branch = main
+	update = none
+
+[submodule "Quasar"]
+	path = Quasar
+	url = https://github.com/mercwar/Quasar.git
+	branch = main
+	update = none
+
+[submodule "AI-DL"]
+	path = AI-DL
+	url = https://github.com/mercwar/AI-DL.git
+	branch = main
+	update = none
+
+[submodule "Robo-Knight-Demos"]
+	path = Robo-Knight-Demos
+	url = https://github.com/mercwar/Robo-Knight-Demos.git
+	branch = main
+	update = none
+
+[submodule "Robo-Knight-Player"]
+	path = Robo-Knight-Player
+	url = https://github.com/mercwar/Robo-Knight-Player.git
+	branch = main
+	update = none
+
+[submodule "Station"]
+	path = Station
+	url = https://github.com/mercwar/Station.git
+	branch = main
+	update = none
+
+[submodule "AVIS"]
+	path = AVIS
+	url = https://github.com/mercwar/AVIS.git
+	branch = main
+	update = none
+
+[submodule "AVIS-AI-INI-DIR-MK-SCAN"]
+	path = AVIS-AI-INI-DIR-MK-SCAN
+	url = https://github.com/mercwar/AVIS-AI-INI-DIR-MK-SCAN.git
+	branch = main
+	update = none
+
+[submodule "AVIS-ALERT-FVS"]
+	path = AVIS-ALERT-FVS
+	url = https://github.com/mercwar/AVIS-ALERT-FVS.git
+	branch = main
+	update = none
+
+[submodule "AVIS-DATALAKE-ENGINE"]
+	path = AVIS-DATALAKE-ENGINE
+	url = https://github.com/mercwar/AVIS-DATALAKE-ENGINE.git
+	branch = main
+	update = none
+
+[submodule "AVIS-LOGIC-CORE"]
+	path = AVIS-LOGIC-CORE
+	url = https://github.com/mercwar/AVIS-LOGIC-CORE.git
+	branch = main
+	update = none
+
+[submodule "AVIS-DL"]
+	path = AVIS-DL
+	url = https://github.com/mercwar/AVIS-DL.git
+	branch = main
+	update = none
+
+[submodule "AVIS-DROP"]
+	path = AVIS-DROP
+	url = https://github.com/mercwar/AVIS-DROP.git
+	branch = main
+	update = none
+
+[submodule "mercwar"]
+	path = mercwar
+	url = https://github.com/mercwar/mercwar.git
+	branch = main
+	update = none
+
+[submodule "LLM-Station"]
+	path = LLM-Station
+	url = https://github.com/mercwar/LLM-Station.git
+	branch = main
+	update = none
+
+[submodule "bin"]
+	path = bin
+	url = https://github.com/mercwar/bin.git
 	branch = main
 	update = none
 

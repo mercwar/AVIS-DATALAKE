@@ -2,24 +2,24 @@ exclude:
   - .github/
   - .gitmodules
   - _site/
-  - bin/
-  - LLM-Station/
-  - mercwar/
-  - AVIS-LOGIC-CORE/
-  - AVIS-DROP/
-  - AVIS-DL/
-  - AVIS/
-  - AVIS-DATALAKE-ENGINE/
-  - AVIS-ALERT-FVS/
-  - AVIS-AI-INI-DIR-MK-SCAN/
-  - AI-DL/
-  - Station/
-  - Robo-Knight-Player/
-  - Robo-Knight-Demos/
-  - Quasar/
-  - Powershell/
   - Nebula/
   - Navigator-MSVC-Academy/
+  - Powershell/
+  - Quasar/
+  - AI-DL/
+  - Robo-Knight-Demos/
+  - Robo-Knight-Player/
+  - Station/
+  - AVIS/
+  - AVIS-AI-INI-DIR-MK-SCAN/
+  - AVIS-ALERT-FVS/
+  - AVIS-DATALAKE-ENGINE/
+  - AVIS-LOGIC-CORE/
+  - AVIS-DL/
+  - AVIS-DROP/
+  - mercwar/
+  - LLM-Station/
+  - bin/
   - DHTML-STUDIO/
   - NAVIGATOR-LLM-ACADEMY/
   - AVIS-TRAY-MENU/
